@@ -1,0 +1,184 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.kiddy{
+  margin-top: -2%;
+}
+
+.kiddy .carousel {
+  background-image: url("./assets/63b4c286080cb79497c84670f0da4f1514009d5a.jpg");
+  background-size: cover;
+  background-position: bottom;
+  height: 350px;
+  width: 100%;
+}
+.barcode {
+  margin-left: 63%;
+}
+
+.off-txt h4 {
+  font-size: 3rem;
+  color: black;
+  margin-left: 65%;
+  letter-spacing: 0.1ch;
+}
+.off-txt h3 {
+  margin-left: 65%;
+  font-size: 1.9rem;
+  color: black;
+  letter-spacing: 1.8ch;
+}
+
+.off-txt h2 {
+  font-size: 6rem;
+  color: black;
+  margin-left: 63%;
+}
+
+.category ul li {
+  font-size: 30;
+  cursor: pointer;
+}
+.navbar{
+  position: relative;
+}
+
+.navbar .nav-logo h1{
+  color: #8B3030;
+  letter-spacing:0% ;
+  font-family: Inter;
+}
+.navbar .icon{
+  margin-left: 60%;
+}
+.navbar .nav-logo p{
+  letter-spacing: 0.9ch;
+  font-size: 11px;
+  font-weight: 500;
+  margin-top: -20%;
+}
+.navbar-toggler i{
+  color: #8B3030;
+}
+/* .icon ul{
+  margin-left: 82%;
+} */
+
+.icon i{
+  cursor: pointer;
+}
+
+.inputBox:focus {
+  outline: none;
+  border-color: #8B3030;
+}
+.filter {
+  font-size: 15px;
+  font-weight: 300;
+}
+.filter button {
+  height: 30px;
+}
+.heartIcon{
+  margin-left: 80%;
+  margin-top: 8%;
+  position: absolute;
+  font-weight: bold;
+}
+.toast{
+  position: 'top-center'
+}
+@media (max-width : 768px){
+  #navbarNav ul{
+    display: block;
+  }
+
+  .categories h2{
+    font-size: 18px;
+    margin-left: -10%;
+  }
+  .categories .filter p{
+    font-size: 15px;
+    margin-left: -15%;
+  }
+  .filter .category-btn{
+    font-size: 10px;
+    margin-left: 4%;
+  }
+  .kiddy .carousel {
+  background-position: bottom;
+  max-height: 250px;
+  width: 100%;
+}
+.barcode img{
+  max-width: 130px;
+}
+.off-txt h4 {
+  font-size: 1.7rem;
+  margin-left: 64%;
+  margin-bottom: 15px;
+}
+ .off-txt h3 {
+  margin-left: 65%;
+  font-size: 1rem;
+}
+
+.off-txt h2 {
+  font-size: 4rem;
+  margin-left: 63%;
+}
+.navbar .nav-logo p{
+  font-size: 8px;
+}
+
+}
+
+@media (max-width: 250px) {
+
+   #navbarNav ul{
+    display: block;
+  }
+
+  .categories h2{
+    font-size: 15px;
+    margin-left: -25%;
+  }
+  .categories .filter p{
+    font-size: 13px;
+    margin-left: -60%;
+  }
+  .filter .category-btn{
+    font-size: 10px;
+    height: 30px;
+    margin-left: -5%;
+  }
+  .kiddy .carousel {
+  background-position: bottom;
+  max-height: 250px;
+  width: 100%;
+}
+.barcode img{
+  max-width: 130px;
+}
+.off-txt h4 {
+  font-size: 1.7rem;
+  margin-left: 64%;
+  margin-bottom: 15px;
+}
+ .off-txt h3 {
+  margin-left: 65%;
+  font-size: 1rem;
+}
+
+.off-txt h2 {
+  font-size: 4rem;
+  margin-left: 63%;
+}
+.navbar .nav-logo p{
+  font-size: 8px;
+}
+
+}
